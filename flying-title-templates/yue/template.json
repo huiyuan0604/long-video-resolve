@@ -5,7 +5,7 @@
   "direction": "ltr",
   "topic": {
     "font": "Adobe Heiti Std",
-    "style": "Regular",
+    "style": "R",
     "px": 39,
     "spacing": 0,
     "space": 0
@@ -18,8 +18,8 @@
     "space": 0
   },
   "speaker": {
-    "font": "Calibri",
-    "style": "Regular",
+    "font": "Adobe Heiti Std",
+    "style": "R",
     "px": 35,
     "spacing": 0,
     "space": 0,
@@ -63,5 +63,20 @@
       "date": "2025/11/08",
       "qa": "現場互動"
     }
-  }
+  },
+  "course_badge_text": [
+    "翻譯及口形由AI生成",
+    "內容及場景均屬真實"
+  ],
+  "font_dependencies": [
+    {
+      "family": "Adobe Heiti Std",
+      "style": "R",
+      "postscript": "AdobeHeitiStd-Regular",
+      "face_index": 0,
+      "variation_values": {},
+      "sha256": "1bc0501f5a5f3e733102ed3a3b1e5e5680d6295e9d4dada4786f8f9717477610",
+      "version": "5.015991"
+    }
+  ]
 }
